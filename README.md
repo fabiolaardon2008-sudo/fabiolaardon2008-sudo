@@ -5,9 +5,9 @@
 **Estudiante · El Salvador**
 *Con dedicación y empeño*
 
-[![[Badge 1]](https://img.shields.io/badge/[Texto]-[Color]?style=for-the-badge&logo=[logo]&logoColor=white)]()
-[![[Badge 2]](https://img.shields.io/badge/[Texto]-[Color]?style=for-the-badge&logo=[logo]&logoColor=white)]()
-[![[Tu país]](https://img.shields.io/badge/[País]-🇸🇻-[Color]?style=for-the-badge)]()
+[![[HTML]5](https://img.shields.io/badge/HTML5-F16529?style=for-the-badge&logo=html5&logoColor=white)]()
+[![[PYTHON]](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=[python&logoColor=white)]()
+[![[El Salvador]](https://img.shields.io/badge/El_Salvador-🇸🇻-0F474F?style=for-the-badge)]()
 
 </div>
 
@@ -32,13 +32,13 @@ Soy una desarrolladora que día a día aprende con dedicación de cada práctica
 
 **[Categoría 1]**
 
-![Python](https://img.shields.io/badge/Python-[Color]?style=flat-square&logo=[logo]&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-[Color]?style=flat-square&logo=[logo]&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
 
 **[Categoría 2]**
 
-![HTML](https://img.shields.io/badge/HTML-[Color]?style=flat-square&logo=[logo]&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-[Color]?style=flat-square&logo=[logo]&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML-F16529?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
 
 
 
